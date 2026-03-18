@@ -15,7 +15,7 @@ export default function Home() {
             quantity: 2
           }
         }
-        blockchains={ ['ethereum','bsc','polygon','base'] }
+        blockchains={ ['ethereum','bsc','polygon','base','celo'] }
       />
 
     </div>
